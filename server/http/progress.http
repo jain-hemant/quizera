@@ -1,0 +1,28 @@
+### Create new progress
+POST http://localhost:3000/api/progresses
+Content-Type: application/json
+
+{
+    "user_id": "60d5f1b3e7b3c1b6a8f3b3a6",
+    "topic_id": "60d5f1b3e7b3c1b6a8f3b3a4",
+    "mastery_score": 0.85,
+    "attempts": 5
+}
+
+### Get all progresses
+GET http://localhost:3000/api/progresses
+
+### Get progress by ID
+GET http://localhost:3000/api/progresses/60d5f1b3e7b3c1b6a8f3b3b0
+
+### Update progress
+PUT http://localhost:3000/api/progresses/60d5f1b3e7b3c1b6a8f3b3b0
+Content-Type: application/json
+
+{
+    "mastery_score": 0.92,
+    "attempts": 7
+}
+
+### Delete progress
+DELETE http://localhost:3000/api/progresses/60d5f1b3e7b3c1b6a8f3b3b0

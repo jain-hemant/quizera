@@ -1,0 +1,51 @@
+### Create a new quiz
+POST http://localhost:3000/api/quizzes
+Content-Type: application/json
+
+{
+    "title": "JavaScript Basics Quiz",
+    "topic_id": "60d5f1b3e7b3c1b6a8f3b3a4",
+    "difficulty": "easy",
+    "questions": [
+        {
+            "question": "What is arrow function in JavaScript?",
+            "options": ["short", "long", "arrow", "all of the above"],
+            "correct_answer": "arrow",
+            "explanation": "arrow function is declare with arrow in JavaScript."
+        }
+    ],
+    "created_by": "60d5f1b3e7b3c1b6a8f3b3a6"
+}
+
+### Get all quizzes
+GET http://localhost:3000/api/quizzes
+
+### Get a quiz by ID
+GET http://localhost:3000/api/quizzes/60d5f1b3e7b3c1b6a8f3b3a5
+
+### Update a quiz
+PUT http://localhost:3000/api/quizzes/60d5f1b3e7b3c1b6a8f3b3a5
+Content-Type: application/json
+
+{
+    "title": "JavaScript Advanced Quiz",
+    "topic_id": "60d5f1b3e7b3c1b6a8f3b3a4",
+    "difficulty": "hard",
+    "questions": [
+        {
+            "question": "What is a closure in JavaScript?",
+            "options": [
+                "A function that has access to its own scope, the scope of the outer function, and the global scope.",
+                "A function that is passed as an argument to another function.",
+                "A function that returns another function.",
+                "all of the above"
+            ],
+            "correct_answer": "A function that has access to its own scope, the scope of the outer function, and the global scope.",
+            "explanation": "A closure is the combination of a function and the lexical environment within which that function was declared."
+        }
+    ],
+    "created_by": "60d5f1b3e7b3c1b6a8f3b3a6"
+}
+
+### Delete a quiz
+DELETE http://localhost:3000/api/quizzes/60d5f1b3e7b3c1b6a8f3b3a5

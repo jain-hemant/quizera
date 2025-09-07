@@ -1,0 +1,22 @@
+POST http://localhost:3000/api/auth/register
+Content-Type: application/json
+
+{
+    "name":"Honey",
+    "email":"honey@gmail.com",
+    "password":"123456"
+}
+
+###
+
+POST http://localhost:3000/api/auth/login
+Content-Type: application/json
+
+{
+    "email":"honey@gmail.com",
+    "password":"123456"
+}
+
+###
+
+GET http://localhost:3000/api/auth/logout

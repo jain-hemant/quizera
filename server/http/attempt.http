@@ -1,0 +1,40 @@
+### Create a new attempt
+POST http://localhost:3000/api/attempts
+Content-Type: application/json
+
+{
+    "quiz_id": "60d5f1b3e7b3c1b6a8f3b3a5",
+    "user_id": "60d5f1b3e7b3c1b6a8f3b3a6",
+    "score": 80,
+    "time_taken": 120,
+    "answers": [
+        {
+            "question_id": "60d5f1b3e7b3c1b6a8f3b3a7",
+            "selected_option": "all of the above",
+            "correct": true
+        },
+        {
+            "question_id": "60d5f1b3e7b3c1b6a8f3b3a8",
+            "selected_option": "object",
+            "correct": true
+        }
+    ]
+}
+
+### Get all attempts
+GET http://localhost:3000/api/attempts
+
+### Get an attempt by ID
+GET http://localhost:3000/api/attempts/60d5f1b3e7b3c1b6a8f3b3a9
+
+### Update an attempt
+PUT http://localhost:3000/api/attempts/60d5f1b3e7b3c1b6a8f3b3a9
+Content-Type: application/json
+
+{
+    "score": 90,
+    "time_taken": 100
+}
+
+### Delete an attempt
+DELETE http://localhost:3000/api/attempts/60d5f1b3e7b3c1b6a8f3b3a9

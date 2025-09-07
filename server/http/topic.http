@@ -1,0 +1,30 @@
+### Create a new topic
+POST http://localhost:3000/api/topics
+Content-Type: application/json
+
+{
+    "title": "Introduction to JavaScript",
+    "description": "A beginner-friendly introduction to the JavaScript programming language.",
+    "difficulty": "beginner",
+    "tags": ["JavaScript", "Web Development", "Programming"]
+}
+
+### Get all topics
+GET http://localhost:3000/api/topics
+
+### Get a topic by ID
+GET http://localhost:3000/api/topics/60d5f1b3e7b3c1b6a8f3b3a4
+
+### Update a topic
+PUT http://localhost:3000/api/topics/60d5f1b3e7b3c1b6a8f3b3a4
+Content-Type: application/json
+
+{
+    "title": "Advanced JavaScript Concepts",
+    "description": "An in-depth look at advanced JavaScript concepts such as closures, promises, and async/await.",
+    "difficulty": "advanced",
+    "tags": ["JavaScript", "Web Development", "Programming", "Advanced"]
+}
+
+### Delete a topic
+DELETE http://localhost:3000/api/topics/60d5f1b3e7b3c1b6a8f3b3a4
